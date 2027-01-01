@@ -1,4 +1,4 @@
-const CACHE = 'temas-campo-v1'; // suba el número al publicar cambios
+const CACHE = 'temas-campo-v2'; // suba el número al publicar cambios
 const ARCHIVOS = ['./','index.html','styles.css','data.js','app.js','manifest.webmanifest',
   'icons/icon-192.png','icons/icon-512.png','icons/favicon-32.png','icons/apple-touch-icon.png'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARCHIVOS)).then(() => self.skipWaiting())));

@@ -3,7 +3,7 @@
   "short_name": "Temas Campo",
   "description": "Temas breves para la reunión antes de salir a predicar.",
   "lang": "es",
-  "id": "./",
+  "id": "/temas-servicio-campo/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
